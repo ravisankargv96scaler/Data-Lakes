@@ -1,0 +1,5 @@
+{
+  "name": "44d-Deep Dive: Data Lakes",
+  "description": "An interactive educational journey into modern data lake architecture, explaining concepts like Schema-on-Read, Separation of Compute/Storage, and the Data Swamp risk.",
+  "requestFramePermissions": []
+}
